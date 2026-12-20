@@ -1,78 +1,69 @@
 {
   "sent": [
     {
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias",
-      "date": "2026-11-23"
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+      "date": "2026-12-20"
     },
     {
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages",
-      "date": "2026-11-23"
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "date": "2026-12-20"
     },
     {
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac",
-      "date": "2026-11-23"
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "date": "2026-12-20"
     },
     {
-      "url": "https://techcrunch.com/2026/11/20/super-hot-rock-geothermal-could-end-data-center-energy-woes",
-      "date": "2026-11-23"
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "date": "2026-12-20"
     },
     {
-      "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now",
-      "date": "2026-11-23"
+      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+      "date": "2026-12-20"
     },
     {
-      "url": "https://techcrunch.com/2026/11/20/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online",
-      "date": "2026-11-23"
+      "url": "https://arxiv.org/abs/2612.27520v1",
+      "date": "2026-12-20"
     },
     {
-      "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too",
-      "date": "2026-11-23"
+      "url": "https://arxiv.org/abs/2612.24105v2",
+      "date": "2026-12-20"
     }
   ],
   "topics": [
     {
-      "label": "Nvidia's Management Challenges",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias"
+      "label": "AI-Driven Cybersecurity Concerns",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright"
     },
     {
-      "label": "AI Agents in Messaging Apps",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages"
+      "label": "AI Development Pace and Market Expectations",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
     },
     {
-      "label": "Apple's Development of AI Agents",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac"
+      "label": "Real-Time AI Model Launch by Thinking Machines",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
     },
     {
-      "label": "Geothermal Energy Solutions for Data Centers",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/20/super-hot-rock-geothermal-could-end-data-center-energy-woes"
+      "label": "AI in Search Engine Functionality",
+      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
     },
     {
-      "label": "AI's Role in Cybersecurity Vulnerabilities",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now"
+      "label": "New Developments in AI Infrastructure",
+      "date": "2026-12-20",
+      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890"
     },
     {
-      "label": "Data Security Breaches in Tech Firms",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/20/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online"
+      "label": "AI Model Inference Communication Challenges",
+      "date": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.27520v1"
     },
     {
-      "label": "AI-Powered Gadgets for Home Offices",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter"
-    },
-    {
-      "label": "AI's Impact on Mathematical Research",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too"
+      "label": "AI Kernel Optimization for Infrastructure Efficiency",
+      "date": "2026-12-20",
+      "url": "https://arxiv.org/abs/2612.24105v2"
     }
   ]
 }
