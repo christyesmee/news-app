@@ -27,6 +27,22 @@
     {
       "url": "https://arxiv.org/abs/2612.24105v2",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "date": "2026-12-22"
     }
   ],
   "topics": [
@@ -64,6 +80,26 @@
       "label": "AI Kernel Optimization for Infrastructure Efficiency",
       "date": "2026-12-20",
       "url": "https://arxiv.org/abs/2612.24105v2"
+    },
+    {
+      "label": "Chip Export Controls Impact on Tech Industry",
+      "date": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
+    },
+    {
+      "label": "AI Research Restrictions and Competition",
+      "date": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    },
+    {
+      "label": "AI's Role in Transportation Innovations",
+      "date": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business"
+    },
+    {
+      "label": "AI Integration Challenges in Aviation",
+      "date": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
     }
   ]
 }
