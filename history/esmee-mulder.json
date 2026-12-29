@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-      "date": "2026-12-20"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-      "date": "2026-12-20"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "date": "2026-12-20"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-      "date": "2026-12-20"
-    },
-    {
-      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
-      "date": "2026-12-20"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.27520v1",
-      "date": "2026-12-20"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.24105v2",
-      "date": "2026-12-20"
-    },
-    {
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
       "date": "2026-12-22"
     },
@@ -43,44 +15,33 @@
     {
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "date": "2026-12-29"
     }
   ],
   "topics": [
-    {
-      "label": "AI-Driven Cybersecurity Concerns",
-      "date": "2026-12-20",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright"
-    },
-    {
-      "label": "AI Development Pace and Market Expectations",
-      "date": "2026-12-20",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
-    },
-    {
-      "label": "Real-Time AI Model Launch by Thinking Machines",
-      "date": "2026-12-20",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
-    },
-    {
-      "label": "AI in Search Engine Functionality",
-      "date": "2026-12-20",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
-    },
-    {
-      "label": "New Developments in AI Infrastructure",
-      "date": "2026-12-20",
-      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890"
-    },
-    {
-      "label": "AI Model Inference Communication Challenges",
-      "date": "2026-12-20",
-      "url": "https://arxiv.org/abs/2612.27520v1"
-    },
-    {
-      "label": "AI Kernel Optimization for Infrastructure Efficiency",
-      "date": "2026-12-20",
-      "url": "https://arxiv.org/abs/2612.24105v2"
-    },
     {
       "label": "Chip Export Controls Impact on Tech Industry",
       "date": "2026-12-22",
@@ -100,6 +61,36 @@
       "label": "AI Integration Challenges in Aviation",
       "date": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+    },
+    {
+      "label": "AI-Assisted Cybersecurity Threats in Asia-Pacific",
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+    },
+    {
+      "label": "Impact of Chip Export Controls on Tech Industry",
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+    },
+    {
+      "label": "Cybersecurity Incidents and Their Implications",
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
+    },
+    {
+      "label": "Trends in AI Development and Regulation",
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+    },
+    {
+      "label": "Innovative Startups from TechCrunch Disrupt Battlefield",
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield"
+    },
+    {
+      "label": "AI Chatbots and Medical Advice Reliability",
+      "date": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
     }
   ]
 }
